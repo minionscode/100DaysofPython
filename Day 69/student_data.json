@@ -1,0 +1,17 @@
+{
+    "name": "Harshit",
+    "course": "BTech",
+    "tasks": [
+        {
+            "title": "Reading",
+            "completed": true
+        },
+        {
+            "title": "Cooking",
+            "completed": false
+        }
+    ],
+    "notes": [
+        "Reading in progress"
+    ]
+}

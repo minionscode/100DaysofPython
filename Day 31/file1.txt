@@ -1,0 +1,3 @@
+Hello Python
+Hello File Handling
+This is append mode

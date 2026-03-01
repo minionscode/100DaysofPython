@@ -1,0 +1,12 @@
+Bank Account Management System
+
+Account - ek bank account ka data
+BankStorage - file ka kaam
+BankManager - logic & operations
+main.py - menu & control
+
+project/
+    \_ main.py
+    \_ account.py
+    \_ storage.py
+    \_ manager.py

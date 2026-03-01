@@ -1,0 +1,23 @@
+2026-03-01 13:31:28,524 - INFO - Expense Tracker Pro started
+2026-03-01 13:31:28,524 - WARNING - expenses.json not found, starting fresh
+2026-03-01 13:31:41,557 - DEBUG - Total updated: 1000.00
+2026-03-01 13:31:45,848 - DEBUG - Total updated: 2000.00
+2026-03-01 13:31:53,779 - DEBUG - Total updated: 1000.00
+2026-03-01 13:31:58,860 - DEBUG - Total updated: 2000.00
+2026-03-01 13:31:59,028 - DEBUG - Total updated: 3000.00
+2026-03-01 13:31:59,184 - DEBUG - Total updated: 4000.00
+2026-03-01 13:31:59,333 - DEBUG - Total updated: 5000.00
+2026-03-01 13:31:59,480 - DEBUG - Total updated: 6000.00
+2026-03-01 13:31:59,632 - DEBUG - Total updated: 7000.00
+2026-03-01 13:31:59,944 - DEBUG - Total updated: 8000.00
+2026-03-01 13:32:00,092 - DEBUG - Total updated: 9000.00
+2026-03-01 13:32:02,056 - DEBUG - Total updated: 8000.00
+2026-03-01 13:32:03,250 - DEBUG - Total updated: 7000.00
+2026-03-01 13:32:05,213 - DEBUG - Total updated: 6000.00
+2026-03-01 13:32:06,982 - DEBUG - Total updated: 5000.00
+2026-03-01 13:33:10,024 - INFO - Expense Tracker Pro started
+2026-03-01 13:33:18,007 - INFO - Expense Tracker Pro started
+2026-03-01 13:33:18,008 - WARNING - expenses.json not found, starting fresh
+2026-03-01 13:33:36,204 - DEBUG - Total updated: 1000.00
+2026-03-01 13:33:36,205 - DEBUG - Data saved to expenses.json
+2026-03-01 13:33:36,205 - INFO - Expense added: Shopping - Rs.1000.0
